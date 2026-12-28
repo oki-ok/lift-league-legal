@@ -13,48 +13,54 @@
 </head>
 <body>
   <h1>LiftLeague プライバシーポリシー</h1>
-  <p class="muted">最終更新: 2026年10月</p>
+  <p class="muted">最終更新: 2026年12月28日</p>
 
-  <p>LiftLeague（以下「本アプリ」）は、ユーザーのプライバシーを尊重します。本ポリシーは、本アプリが収集・利用する情報について説明します。</p>
+  <p>LiftLeague（以下「本アプリ」）は、開発者 Ryota Okimoto が提供します。本アプリは、ユーザーのプライバシーを尊重します。本ポリシーは、本アプリが収集・利用する情報について説明します。</p>
 
   <h2>1. 収集する情報</h2>
   <ul>
-    <li><strong>アカウント情報</strong>: メールアドレス、表示名、フレンドコード</li>
+    <li><strong>アカウント情報</strong>: メールアドレス、表示名、フレンドコード。パスワードは認証のため Supabase に送信され、本アプリの画面や独自のデータベースには保存しません</li>
     <li><strong>プロフィール情報</strong>: 体重（スコア計算用）、自己紹介文、プロフィール写真（任意）、トレーニングBGMのプレイリストリンク（任意）</li>
-    <li><strong>トレーニング記録</strong>: 種目、重量、回数、部位、日付（主に端末内に保存）</li>
-    <li><strong>競争・ソーシャルデータ</strong>: スコア、リーグ順位、フレンド関係、対決の申請・結果</li>
-    <li><strong>広告関連データ</strong>: バナー広告の表示のため、端末情報、広告識別子（IDFA 等）、IPアドレス、アプリの利用状況が Google の広告サービス（AdMob）により収集される場合があります</li>
+    <li><strong>トレーニング記録</strong>: 種目、重量、回数、部位、日時、その時点の体重、セットのメモ、重量重視か丁寧さ重視か。端末内に保存し、ログイン中はクラウド（Supabase）にも保存します</li>
+    <li><strong>アプリ内の設定と補助データ</strong>: お気に入り、自作種目、ルーティン、日ごとのメモ、連続記録のフリーズ情報。ログイン中はクラウドにも保存します</li>
+    <li><strong>競争・ソーシャルデータ</strong>: スコア、リーグ順位、フレンド関係、フレンド申請、対決の申請・結果</li>
+    <li><strong>フィードバック</strong>: ログイン中に送った改善要望の本文、アプリのバージョン、送信日時。クラウド（Supabase）に保存し、開発者への通知メール送信に使います</li>
+    <li><strong>広告関連データ</strong>: 広告表示のため、Google AdMob が広告ID（Android の広告ID、iOS の IDFA など）、端末情報、IPアドレス、広告の表示や操作に関する情報を収集する場合があります</li>
+    <li><strong>購入情報</strong>: Premium の月額・年額購入は Apple / Google が処理します。本アプリはカード情報を受け取りません。購入状態の確認には RevenueCat を使い、Premium の権利はアカウントに紐づけて Supabase に保存します。プロモーションコードの引き換え結果も同じ権利として保存します</li>
   </ul>
 
   <h2>2. 情報の利用目的</h2>
   <ul>
     <li>アカウントの作成・認証</li>
-    <li>トレーニング記録とスコアの表示</li>
+    <li>登録完了メールとフィードバック通知メールの送信</li>
+    <li>トレーニング記録とスコアの表示、端末間の同期</li>
     <li>フレンド機能・リーグ・対決の提供</li>
     <li>アプリの改善と不具合対応</li>
-    <li>バナー広告の表示</li>
+    <li>広告の表示</li>
   </ul>
 
   <h2>3. 第三者サービス</h2>
-  <p>クラウド同期には <a href="https://supabase.com">Supabase</a> を利用しています。アカウント情報やプロフィール、フレンド・対決データは Supabase 上に保存されます。</p>
-  <p>本アプリは広告配信のため <a href="https://admob.google.com/">Google AdMob</a> を利用します。Google は広告の表示・効果測定のために情報を収集することがあります。Google の取り扱いについては <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a> および <a href="https://policies.google.com/technologies/ads">Google の広告に関するポリシー</a> をご確認ください。</p>
-
-  <p>プレミアム（アプリ内課金）の購入は Apple（App Store）/ Google（Google Play）が処理します。本アプリがカード情報などの支払い情報を受け取ることはありません。</p>
+  <p>クラウド同期には <a href="https://supabase.com">Supabase</a> を利用しています。アカウント情報、プロフィール、トレーニング記録、フレンド・対決データは Supabase 上に保存されます。</p>
+  <p>アカウント登録後の案内メールと、フィードバックの通知メールは、<a href="https://resend.com">Resend</a> を使って送ります。案内メールの送信のため、登録メールアドレスと表示名を Resend に渡します。フィードバック通知では、フィードバック本文、ユーザーID、アプリのバージョン、送信日時を開発者宛に送ります。</p>
+  <p>本アプリは広告配信のため <a href="https://admob.google.com/">Google AdMob</a> を利用します。Google は広告の表示・効果測定のために、広告ID、端末情報、IPアドレス、広告の利用状況を収集することがあります。Google の取り扱いについては <a href="https://policies.google.com/privacy">Google プライバシーポリシー</a> および <a href="https://policies.google.com/technologies/ads">Google の広告に関するポリシー</a> をご確認ください。</p>
+  <p>Premium の購入は Apple（App Store）/ Google（Google Play）が処理します。購入状態の確認には <a href="https://www.revenuecat.com/">RevenueCat</a> を利用します。本アプリがカード情報などの支払い情報を受け取ることはありません。</p>
 
   <h2>4. データの保存場所</h2>
   <ul>
-    <li>トレーニング記録の多くは<strong>お使いの端末内</strong>に保存されます</li>
-    <li>アカウント・フレンド・対決などはクラウド（Supabase）に保存されます</li>
+    <li>トレーニング記録は<strong>お使いの端末内</strong>に保存します。ログイン中は、同じ記録を<strong>クラウド（Supabase）にも保存</strong>します</li>
+    <li>アカウント、プロフィール、フレンド、対決、クラウド上のトレーニング記録は Supabase に保存されます</li>
+    <li>プロフィール写真は Supabase のストレージに保存されます</li>
     <li>ボディ写真は<strong>お使いの端末内にだけ</strong>保存され、サーバーには送信されません</li>
   </ul>
 
   <h2>5. 情報の共有</h2>
   <p>本アプリは、ユーザーの個人情報を第三者に販売しません。フレンドに公開される情報（表示名、スコア、自己紹介、アイコン、トレーニングBGMのリンクなど）は、フレンド機能の範囲で他のユーザーに表示されます。対決中と対決後は、対決相手に<strong>対決期間中のトレーニング記録</strong>（種目・重量・回数など）が表示されます。<strong>体重は他のユーザーに表示されません。</strong></p>
   <p>トレーニング記録の公開範囲は「全員に公開」「フレンドだけに公開」「公開しない」からユーザー自身が選べ、Profile 画面でいつでも変更できます（選ぶまでは公開しません）。公開を選んだ場合、選んだ範囲のユーザーに<strong>種目・重量・回数・日付</strong>が表示されます。体重・トレーニングした時刻・セットのメモは公開されません。</p>
-  <p>広告表示のため、Google（AdMob）に端末・広告識別子などの情報が送信される場合があります。これは広告配信に必要な範囲です。</p>
+  <p>広告表示のため、Google（AdMob）に広告ID、端末情報、IPアドレスなどが送信される場合があります。これは広告配信に必要な範囲です。</p>
 
   <h2>6. アカウントの削除</h2>
-  <p>本アプリの Profile 画面から「アカウントを削除」により、クラウド上のアカウント・プロフィール・フレンド・対決データを削除できます。端末内のトレーニング記録は残る場合があります。</p>
+  <p>アプリ内では、プロフィール画面の「アカウントを削除」から削除できます。クラウド上のアカウント情報、トレーニング記録、体重、プロフィール、フレンド・対決データを削除します。端末内のトレーニング記録とボディ写真は残る場合があります。</p>
+  <p>アプリを使わない場合も、削除をリクエストできます。手順、削除されるデータ、保持されるデータと期間は <a href="delete-account.html">アカウント削除ページ</a> に書いてあります。登録メールアドレスから <strong>oki.wangan1123@gmail.com</strong> へ「Account deletion request」と送ってください。法令対応に必要な購入記録等は必要な期間のみ保持し、それ以外はリクエスト受付後30日以内に削除します。</p>
 
   <h2>7. お問い合わせ</h2>
   <p>ご質問は以下までご連絡ください。<br />
@@ -62,19 +68,22 @@
 
   <hr />
   <h1>LiftLeague Privacy Policy (English)</h1>
-  <p class="muted">Last updated: October 2026</p>
-  <p>LiftLeague respects your privacy. This policy describes what data we collect and how we use it.</p>
+  <p class="muted">Last updated: December 28, 2026</p>
+  <p>LiftLeague is provided by developer Ryota Okimoto. LiftLeague respects your privacy. This policy describes what data we collect and how we use it.</p>
   <h2>Data we collect</h2>
-  <p>Account email, display name, friend code, profile bio, optional avatar, optional workout music playlist links, body weight (for scoring, not shown to others), workout logs (mostly on-device), scores, leagues, friends, and duels. For ads, Google AdMob may collect device information, advertising identifiers (such as IDFA), IP address, and app activity.</p>
+  <p>Account email, display name, and friend code. The password is sent to Supabase for sign-in and is not stored in the app’s own database. We also collect profile bio, optional avatar, optional workout music playlist links, and body weight (for scoring, not shown to others). Workout logs include exercises, weights, reps, muscle groups, date and time, body weight at that time, set notes, and whether the set focused on load or control. Logs are stored on your device and, while you are signed in, also stored in the cloud on Supabase. Favorites, custom exercises, routines, day notes, and streak-freeze data are stored the same way. We also store scores, leagues, friends, friend requests, and duels. If you send feedback while signed in, we store the feedback text, app version, and time on Supabase and use it to notify the developer.</p>
+  <p>For ads, Google AdMob may collect advertising identifiers (including the Android advertising ID and IDFA), device information, IP address, and ad interactions. Premium monthly and yearly purchases are processed by Apple or Google. We use RevenueCat to manage subscriptions and check subscription status. Premium entitlement is stored on Supabase and tied to the account. Promo-code redemptions are stored the same way. We do not receive card details.</p>
   <h2>Third parties</h2>
-  <p>We use Supabase for cloud sync of account and social features.</p>
-  <p>We use Google AdMob to show banner ads. Google may collect data to deliver and measure ads. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">Google advertising policy</a>.</p>
-  <p>Premium (in-app purchase) is processed by Apple (App Store) / Google (Google Play). We never receive your card or other payment details. Progress photos are stored only on your device and are never uploaded.</p>
+  <p>We use Supabase for cloud storage of account, profile, workout, and social data.</p>
+  <p>We use Resend to send email. After sign-up, Resend sends a welcome email, and the registered email address and display name are sent to Resend for that email. When feedback is submitted, Resend sends a notification email to the developer with the feedback text, user ID, app version, and time.</p>
+  <p>We use Google AdMob to show ads. Google may collect advertising identifiers, device information, IP address, and ad activity to deliver and measure ads. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">Google advertising policy</a>.</p>
+  <p>Premium purchases are processed by Apple (App Store) / Google (Google Play). We use RevenueCat to manage subscriptions. We never receive your card or other payment details. Progress photos are stored only on your device and are never uploaded.</p>
   <h2>Sharing</h2>
   <p>We do not sell personal data. Friends can see your display name, score, bio, avatar, and workout music links. During and after a duel, your opponent can see your workout logs (exercises, weights, reps, etc.) from the duel period. Body weight is not shown to others.</p>
   <p>You choose who can see your training log: everyone, friends only, or only you (it stays private until you choose), and you can change it anytime in Profile. If shared, the chosen users can see your exercises, weights, reps and dates. Body weight, time of day and set notes are never shared.</p>
   <h2>Account deletion</h2>
-  <p>You can delete your cloud account from Profile → Delete account.</p>
+  <p>You can delete your cloud account from Profile → Delete account. This deletes account information, workout records, body weight, profile, friends, and duel data. Workout logs and progress photos stored only on your device may remain.</p>
+  <p>If you do not use the app, you can still request deletion. See the <a href="delete-account.html">account deletion page</a> for the steps, the data that is deleted, and the data that is kept. From your registered email address, send “Account deletion request” to <strong>oki.wangan1123@gmail.com</strong>. Purchase records and similar records required for legal compliance are kept only for as long as needed. All other data is deleted within 30 days after we receive the request.</p>
   <h2>Contact</h2>
   <p><strong>oki.wangan1123@gmail.com</strong></p>
 </body>
