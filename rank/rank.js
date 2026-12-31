@@ -8,6 +8,7 @@ const I18N = {
     description: '体重、種目、重量、回数を入れると、推定1RM・体重比・IronからChampionまでのランクがその場で分かります。登録なしで使えるLiftLeagueのランク判定です。',
     bw: '体重 (kg)',
     exercise: '種目',
+    exerciseSearch: '種目名で探す',
     weight: '重量 (kg)',
     reps: '回数',
     note: '推定1RMは、1回ならその重量、2回以上は最大15回までで計算します。',
@@ -24,6 +25,8 @@ const I18N = {
     challengeTitle: '挑戦状',
     challengeLead: '発行者の記録です。体重は表示しません。',
     issuerRatio: '発行者の体重比',
+    issuerResult: '発行者',
+    challengerResult: 'あなた',
     win: 'あなたの勝ちです',
     lose: '発行者の勝ちです',
     tie: '引き分けです',
@@ -48,6 +51,7 @@ const I18N = {
     description: 'Check estimated 1RM, bodyweight ratio, and strength rank from Iron to Champion without signing up.',
     bw: 'Body weight (kg)',
     exercise: 'Lift',
+    exerciseSearch: 'Search lifts',
     weight: 'Weight (kg)',
     reps: 'Reps',
     note: 'One rep uses the lifted weight. Two or more reps use at most 15 reps.',
@@ -64,6 +68,8 @@ const I18N = {
     challengeTitle: 'Challenge',
     challengeLead: 'This is the issuer’s result. Body weight is not shown.',
     issuerRatio: 'Issuer bodyweight ratio',
+    issuerResult: 'Issuer',
+    challengerResult: 'You',
     win: 'You win',
     lose: 'The issuer wins',
     tie: 'It is a tie',
@@ -88,6 +94,7 @@ const I18N = {
     description: 'Calcula 1RM estimado, ratio respecto al peso corporal y rango sin registrarte.',
     bw: 'Peso corporal (kg)',
     exercise: 'Ejercicio',
+    exerciseSearch: 'Buscar ejercicio',
     weight: 'Peso (kg)',
     reps: 'Repeticiones',
     note: 'Una repetición usa el peso levantado. Con dos o más se usan como máximo 15.',
@@ -104,6 +111,8 @@ const I18N = {
     challengeTitle: 'Desafío',
     challengeLead: 'Este es el resultado de quien te reta. No se muestra el peso corporal.',
     issuerRatio: 'Ratio de quien reta',
+    issuerResult: 'Quien reta',
+    challengerResult: 'Tú',
     win: 'Ganas tú',
     lose: 'Gana quien te retó',
     tie: 'Empate',
@@ -128,6 +137,7 @@ const I18N = {
     description: 'Xem 1RM ước tính, tỷ lệ theo cân nặng và hạng mà không cần đăng ký.',
     bw: 'Cân nặng (kg)',
     exercise: 'Bài tập',
+    exerciseSearch: 'Tìm bài tập',
     weight: 'Mức tạ (kg)',
     reps: 'Số lần',
     note: '1 lần dùng đúng mức tạ. Từ 2 lần trở lên tính tối đa 15 lần.',
@@ -144,6 +154,8 @@ const I18N = {
     challengeTitle: 'Thách đấu',
     challengeLead: 'Đây là kết quả của người gửi. Không hiện cân nặng.',
     issuerRatio: 'Tỷ lệ của người gửi',
+    issuerResult: 'Người gửi',
+    challengerResult: 'Bạn',
     win: 'Bạn thắng',
     lose: 'Người gửi thắng',
     tie: 'Hòa',
@@ -168,6 +180,7 @@ const I18N = {
     description: '无需注册，即可查看估算1RM、体重比和力量等级。',
     bw: '体重 (kg)',
     exercise: '动作',
+    exerciseSearch: '搜索动作',
     weight: '重量 (kg)',
     reps: '次数',
     note: '1次按举起的重量计算。2次及以上最多按15次计算。',
@@ -184,6 +197,8 @@ const I18N = {
     challengeTitle: '挑战书',
     challengeLead: '这是发起人的成绩。不显示体重。',
     issuerRatio: '发起人体重比',
+    issuerResult: '发起人',
+    challengerResult: '你',
     win: '你获胜',
     lose: '发起人获胜',
     tie: '平局',
@@ -309,6 +324,7 @@ function applyCopy() {
   document.getElementById('page-lead').textContent = copy.lead;
   document.getElementById('label-bw').textContent = copy.bw;
   document.getElementById('label-exercise').textContent = copy.exercise;
+  document.getElementById('exercise-search').placeholder = copy.exerciseSearch;
   document.getElementById('label-weight').textContent = copy.weight;
   document.getElementById('label-reps').textContent = copy.reps;
   document.getElementById('rep-note').textContent = copy.note;
@@ -335,7 +351,42 @@ function renderLangs() {
       fillExercises();
       renderChallenge();
       if (state.result) renderResult(state.result);
-      renderCta();
+    });
+    row.appendChild(btn);
+  }
+}
+
+function selectedExerciseId() {
+  if (state.challenge?.status === 'ok' && state.challenge.exerciseId) {
+    return state.challenge.exerciseId;
+  }
+  return document.getElementById('exercise').value;
+}
+
+function matchesExercise(exercise, query) {
+  if (!query) return true;
+  const haystack = [
+    exercise.id,
+    exercise.nameJa,
+    exercise.nameEn,
+    exerciseName(exercise),
+  ].join(' ').toLowerCase();
+  return haystack.includes(query);
+}
+
+function renderFeaturedExercises() {
+  const row = document.getElementById('featured-exercises');
+  row.innerHTML = '';
+  const current = selectedExerciseId();
+  for (const exercise of state.catalog.exercises.filter((item) => item.featured)) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = exerciseName(exercise);
+    btn.setAttribute('aria-pressed', String(exercise.id === current));
+    btn.addEventListener('click', () => {
+      document.getElementById('exercise').value = exercise.id;
+      document.getElementById('exercise-search').value = '';
+      fillExercises();
     });
     row.appendChild(btn);
   }
@@ -343,12 +394,31 @@ function renderLangs() {
 
 function fillExercises() {
   const select = document.getElementById('exercise');
+  const picker = document.getElementById('exercise-picker');
+  const locked = document.getElementById('locked-exercise');
+  const challengeLocked = state.challenge?.status === 'ok' && state.challenge.exerciseId;
+  picker.classList.toggle('hidden', Boolean(challengeLocked));
+  locked.classList.toggle('hidden', !challengeLocked);
+  select.required = !challengeLocked;
+  if (challengeLocked) {
+    const exercise = state.catalog.exercises.find((item) => item.id === state.challenge.exerciseId);
+    select.innerHTML = '';
+    const option = document.createElement('option');
+    option.value = state.challenge.exerciseId;
+    option.textContent = exercise ? exerciseName(exercise) : state.challenge.exerciseId;
+    select.appendChild(option);
+    select.value = state.challenge.exerciseId;
+    locked.textContent = option.textContent;
+    return;
+  }
   const current = select.value;
+  const query = document.getElementById('exercise-search').value.trim().toLowerCase();
   select.innerHTML = '';
   const featured = state.catalog.exercises.filter((item) => item.featured);
   const rest = state.catalog.exercises.filter((item) => !item.featured);
   for (const group of [featured, rest]) {
     for (const exercise of group) {
+      if (!matchesExercise(exercise, query)) continue;
       const option = document.createElement('option');
       option.value = exercise.id;
       option.textContent = exerciseName(exercise);
@@ -357,8 +427,10 @@ function fillExercises() {
   }
   if ([...select.options].some((option) => option.value === current)) {
     select.value = current;
+  } else if (select.options.length) {
+    select.value = select.options[0].value;
   }
-  if (state.challenge?.exerciseId) select.value = state.challenge.exerciseId;
+  renderFeaturedExercises();
 }
 
 function renderChallenge() {
@@ -382,12 +454,16 @@ function renderChallenge() {
   }
   const exercise = state.catalog.exercises.find((item) => item.id === state.challenge.exerciseId);
   banner.classList.remove('hidden');
+  const friend = state.challenge.friendCode
+    ? `<p>${copy.friend}: <strong>${state.challenge.friendCode}</strong></p>`
+    : '';
   banner.innerHTML = `
     <strong>${copy.challengeTitle}</strong>
     <p>${copy.challengeLead}</p>
     <p>${exercise ? exerciseName(exercise) : state.challenge.exerciseId}</p>
     <p>${copy.issuerRatio}: ${Number(state.challenge.issuerRatio).toFixed(2)}× BW</p>
     <p>${copy.ranks[state.challenge.issuerRank] || state.challenge.issuerRank}</p>
+    ${friend}
   `;
 }
 
@@ -422,11 +498,18 @@ function renderResult(result) {
     : copy.champion;
   const vs = document.getElementById('result-vs');
   if (state.challenge?.status === 'ok') {
-    const outcome = compareChallenge(result, Number(state.challenge.issuerRatio));
-    vs.textContent = copy[outcome];
+    const issuerRatio = Number(state.challenge.issuerRatio);
+    const outcome = compareChallenge(result, issuerRatio);
+    const issuerRank = copy.ranks[state.challenge.issuerRank] || state.challenge.issuerRank;
+    vs.innerHTML = `
+      <p>${copy.issuerResult}: ${issuerRatio.toFixed(2)}× BW · ${issuerRank}</p>
+      <p>${copy.challengerResult}: ${result.ratio.toFixed(2)}× BW · ${copy.ranks[result.rank]}</p>
+      <p>${copy[outcome]}</p>
+    `;
     vs.classList.remove('hidden');
   } else {
     vs.classList.add('hidden');
+    vs.innerHTML = '';
   }
   renderCta();
 }
@@ -504,17 +587,22 @@ async function boot() {
     event.preventDefault();
     const result = judgeLift({
       catalog: state.catalog,
-      exerciseId: document.getElementById('exercise').value,
+      exerciseId: selectedExerciseId(),
       bodyWeightKg: Number(document.getElementById('body-weight').value),
       weightKg: Number(document.getElementById('weight').value),
       reps: Number(document.getElementById('reps').value),
     });
+    if (state.challenge?.status === 'ok' && result.exercise.id !== state.challenge.exerciseId) {
+      return;
+    }
     if (!result) return;
     state.result = result;
     renderResult(result);
     track('rank_complete');
     if (state.challenge?.status === 'ok') track('challenge_complete');
   });
+  document.getElementById('exercise-search').addEventListener('input', fillExercises);
+  document.getElementById('exercise').addEventListener('change', renderFeaturedExercises);
   document.getElementById('save-btn').addEventListener('click', saveCard);
   document.getElementById('share-btn').addEventListener('click', shareCard);
 }
