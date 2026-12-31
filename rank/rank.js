@@ -496,6 +496,7 @@ async function boot() {
   renderLangs();
   fillExercises();
   await loadChallenge();
+  fillExercises();
   renderChallenge();
   track('page_view');
 
