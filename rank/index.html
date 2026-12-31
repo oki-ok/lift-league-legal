@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ベンチプレス 体重比 ランク判定 | LiftLeague</title>
+  <meta name="description" content="体重、種目、重量、回数を入れると、推定1RM・体重比・IronからChampionまでのランクがその場で分かります。登録なしで使えるLiftLeagueのランク判定です。" />
+  <link rel="canonical" href="https://oki-ok.github.io/lift-league-legal/rank/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="LiftLeague" />
+  <meta property="og:title" content="ベンチプレス 体重比 ランク判定 | LiftLeague" />
+  <meta property="og:description" content="登録なしで、ベンチプレスやスクワットの体重比ランクを判定できます。" />
+  <meta property="og:url" content="https://oki-ok.github.io/lift-league-legal/rank/" />
+  <meta property="og:image" content="https://oki-ok.github.io/lift-league-legal/rank/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Bench press bodyweight ratio rank | LiftLeague" />
+  <meta name="twitter:description" content="Check your estimated 1RM, bodyweight ratio, and strength rank without signing up." />
+  <meta name="twitter:image" content="https://oki-ok.github.io/lift-league-legal/rank/og.png" />
+  <link rel="icon" href="app_icon.png" />
+  <link rel="stylesheet" href="rank.css" />
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">LIFT LEAGUE</p>
+    <h1 id="page-title">ベンチプレス 体重比 ランク判定</h1>
+    <p id="page-lead" class="lead">体重、種目、重量、回数を入れると、推定1RMと体重比、IronからChampionまでのランクがその場で出ます。</p>
+
+    <div class="lang-row" id="lang-row" aria-label="Language"></div>
+
+    <section id="challenge-banner" class="challenge hidden"></section>
+    <section id="expired-panel" class="panel hidden">
+      <p id="expired-message"></p>
+      <p id="expired-lead"></p>
+      <div id="expired-cta" class="cta"></div>
+    </section>
+
+    <form id="rank-form" class="panel">
+      <label>
+        <span id="label-bw">体重 (kg)</span>
+        <input id="body-weight" name="bodyWeight" type="number" inputmode="decimal" min="20" max="300" step="0.1" required />
+      </label>
+      <label>
+        <span id="label-exercise">種目</span>
+        <select id="exercise" name="exercise" required></select>
+      </label>
+      <label>
+        <span id="label-weight">重量 (kg)</span>
+        <input id="weight" name="weight" type="number" inputmode="decimal" min="1" max="500" step="0.5" required />
+      </label>
+      <label>
+        <span id="label-reps">回数</span>
+        <input id="reps" name="reps" type="number" inputmode="numeric" min="1" max="30" step="1" required />
+      </label>
+      <p id="rep-note" class="note">推定1RMは、1回ならその重量、2回以上は最大15回までで計算します。</p>
+      <button id="judge-btn" type="submit">ランクを判定する</button>
+    </form>
+
+    <section id="result" class="hidden">
+      <article id="result-card" class="card">
+        <img id="rank-mark" alt="" />
+        <p id="rank-name" class="rank-name"></p>
+        <p id="rank-sub" class="rank-sub"></p>
+        <h2 id="result-exercise"></h2>
+        <p id="result-ratio" class="ratio"></p>
+        <p id="result-e1rm"></p>
+        <p id="result-next" class="next"></p>
+        <p id="result-vs" class="vs hidden"></p>
+        <p class="brand">LIFT LEAGUE</p>
+      </article>
+      <div class="actions">
+        <button id="save-btn" type="button">画像を保存</button>
+        <button id="share-btn" type="button">画像をシェア</button>
+      </div>
+      <div id="app-cta" class="panel cta"></div>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script type="module" src="rank.js"></script>
+</body>
+</html>

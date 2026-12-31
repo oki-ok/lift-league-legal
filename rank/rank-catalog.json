@@ -1,0 +1,2125 @@
+{
+  "maxReps": 15,
+  "ranks": [
+    "iron",
+    "bronze",
+    "silver",
+    "gold",
+    "platinum",
+    "diamond",
+    "master",
+    "champion"
+  ],
+  "thresholds": {
+    "bench": [
+      0.6,
+      0.8,
+      1.0,
+      1.2,
+      1.4,
+      1.6,
+      1.8,
+      2.0
+    ],
+    "squat": [
+      0.7,
+      0.95,
+      1.2,
+      1.45,
+      1.7,
+      2.0,
+      2.25,
+      2.5
+    ],
+    "singleLegSquat": [
+      0.35,
+      0.5,
+      0.65,
+      0.8,
+      0.95,
+      1.1,
+      1.25,
+      1.4
+    ],
+    "deadlift": [
+      0.9,
+      1.2,
+      1.5,
+      1.8,
+      2.1,
+      2.4,
+      2.7,
+      3.0
+    ],
+    "overhead": [
+      0.35,
+      0.45,
+      0.55,
+      0.7,
+      0.85,
+      1.0,
+      1.1,
+      1.25
+    ],
+    "row": [
+      0.45,
+      0.6,
+      0.75,
+      0.9,
+      1.05,
+      1.2,
+      1.35,
+      1.5
+    ],
+    "pull": [
+      0.9,
+      1.0,
+      1.1,
+      1.25,
+      1.4,
+      1.55,
+      1.7,
+      1.9
+    ],
+    "latPulldown": [
+      0.6,
+      0.75,
+      0.9,
+      1.05,
+      1.2,
+      1.35,
+      1.5,
+      1.7
+    ],
+    "hip": [
+      0.6,
+      0.85,
+      1.1,
+      1.4,
+      1.7,
+      2.0,
+      2.3,
+      2.6
+    ],
+    "raise": [
+      0.15,
+      0.22,
+      0.3,
+      0.38,
+      0.48,
+      0.58,
+      0.68,
+      0.8
+    ],
+    "curl": [
+      0.25,
+      0.35,
+      0.45,
+      0.55,
+      0.68,
+      0.8,
+      0.92,
+      1.05
+    ],
+    "triceps": [
+      0.4,
+      0.55,
+      0.7,
+      0.85,
+      1.0,
+      1.15,
+      1.3,
+      1.45
+    ],
+    "fly": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.62,
+      0.74,
+      0.86,
+      1.0
+    ],
+    "isolation": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.62,
+      0.74,
+      0.86,
+      1.0
+    ],
+    "legPress": [
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.6,
+      4.2,
+      5.0
+    ],
+    "legExtension": [
+      0.5,
+      0.75,
+      1.0,
+      1.3,
+      1.6,
+      1.9,
+      2.15,
+      2.4
+    ],
+    "legCurl": [
+      0.3,
+      0.45,
+      0.6,
+      0.75,
+      0.9,
+      1.1,
+      1.3,
+      1.5
+    ],
+    "calf": [
+      0.6,
+      0.9,
+      1.2,
+      1.5,
+      1.9,
+      2.3,
+      2.7,
+      3.2
+    ],
+    "abMachine": [
+      0.3,
+      0.45,
+      0.6,
+      0.8,
+      1.0,
+      1.25,
+      1.5,
+      1.8
+    ],
+    "shrug": [
+      0.6,
+      0.9,
+      1.2,
+      1.5,
+      1.9,
+      2.3,
+      2.7,
+      3.2
+    ],
+    "adductionAbduction": [
+      0.3,
+      0.45,
+      0.6,
+      0.8,
+      1.0,
+      1.25,
+      1.5,
+      1.8
+    ]
+  },
+  "featured": [
+    "ベンチプレス",
+    "インクラインベンチプレス",
+    "スクワット",
+    "デッドリフト",
+    "バーベルショルダープレス",
+    "ベントオーバーロウ"
+  ],
+  "exercises": [
+    {
+      "id": "ベンチプレス",
+      "nameJa": "ベンチプレス",
+      "nameEn": "Bench Press",
+      "family": "bench",
+      "coefficient": 1.0,
+      "featured": true,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインベンチプレス",
+      "nameJa": "インクラインベンチプレス",
+      "nameEn": "Incline Bench Press",
+      "family": "bench",
+      "coefficient": 0.9,
+      "featured": true,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スクワット",
+      "nameJa": "スクワット",
+      "nameEn": "Squat",
+      "family": "squat",
+      "coefficient": 1.0,
+      "featured": true,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "デッドリフト",
+      "nameJa": "デッドリフト",
+      "nameEn": "Deadlift",
+      "family": "deadlift",
+      "coefficient": 1.0,
+      "featured": true,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "バーベルショルダープレス",
+      "nameJa": "バーベルショルダープレス",
+      "nameEn": "Barbell Shoulder Press",
+      "family": "overhead",
+      "coefficient": 1.0,
+      "featured": true,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ベントオーバーロウ",
+      "nameJa": "ベントオーバーロウ",
+      "nameEn": "Bent-over Row",
+      "family": "row",
+      "coefficient": 1.0,
+      "featured": true,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "EZバーカール",
+      "nameJa": "EZバーカール",
+      "nameEn": "EZ-Bar Curl",
+      "family": "curl",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "JMプレス",
+      "nameJa": "JMプレス",
+      "nameEn": "JM Press",
+      "family": "triceps",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "Tバーロウ",
+      "nameJa": "Tバーロウ",
+      "nameEn": "T-bar Row",
+      "family": "row",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "Vスクワット",
+      "nameJa": "Vスクワット",
+      "nameEn": "V-Squat",
+      "family": "squat",
+      "coefficient": 1.15,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "Yレイズ",
+      "nameJa": "Yレイズ",
+      "nameEn": "Y Raise",
+      "family": "raise",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "アウターサイ",
+      "nameJa": "アウターサイ",
+      "nameEn": "Outer Thigh",
+      "family": "adductionAbduction",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "アップライトロウ",
+      "nameJa": "アップライトロウ",
+      "nameEn": "Upright Row",
+      "family": "row",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "アブマシン",
+      "nameJa": "アブマシン",
+      "nameEn": "Ab Machine",
+      "family": "abMachine",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "アングルドレッグプレス",
+      "nameJa": "アングルドレッグプレス",
+      "nameEn": "Angled Leg Press",
+      "family": "legPress",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "アーノルドプレス",
+      "nameJa": "アーノルドプレス",
+      "nameEn": "Arnold Press",
+      "family": "overhead",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "イェーツロウ",
+      "nameJa": "イェーツロウ",
+      "nameEn": "Yates Row",
+      "family": "row",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインカール",
+      "nameJa": "インクラインカール",
+      "nameEn": "Incline Curl",
+      "family": "curl",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインサイドレイズ",
+      "nameJa": "インクラインサイドレイズ",
+      "nameEn": "Incline Side Raise",
+      "family": "raise",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインダンベルフライ",
+      "nameJa": "インクラインダンベルフライ",
+      "nameEn": "Incline Dumbbell Fly",
+      "family": "fly",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインダンベルベンチプレス",
+      "nameJa": "インクラインダンベルベンチプレス",
+      "nameEn": "Incline Dumbbell Bench Press",
+      "family": "bench",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインチェストプレス",
+      "nameJa": "インクラインチェストプレス",
+      "nameEn": "Incline Chest Press",
+      "family": "bench",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインハンマーカール",
+      "nameJa": "インクラインハンマーカール",
+      "nameEn": "Incline Hammer Curl",
+      "family": "curl",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インクラインリアレイズ",
+      "nameJa": "インクラインリアレイズ",
+      "nameEn": "Incline Rear Delt Raise",
+      "family": "raise",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "インナーサイ",
+      "nameJa": "インナーサイ",
+      "nameEn": "Inner Thigh",
+      "family": "adductionAbduction",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ウォールボール",
+      "nameJa": "ウォールボール",
+      "nameEn": "Wall Ball",
+      "family": "isolation",
+      "coefficient": 0.65,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "オーバーヘッドエクステンション",
+      "nameJa": "オーバーヘッドエクステンション",
+      "nameEn": "Overhead Extension",
+      "family": "triceps",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "キックバック",
+      "nameJa": "キックバック",
+      "nameEn": "Kickback",
+      "family": "triceps",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "クリーン",
+      "nameJa": "クリーン",
+      "nameEn": "Clean",
+      "family": "isolation",
+      "coefficient": 1.35,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "クリーン&ジャーク",
+      "nameJa": "クリーン&ジャーク",
+      "nameEn": "Clean and Jerk",
+      "family": "isolation",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "クリーン&プレス",
+      "nameJa": "クリーン&プレス",
+      "nameEn": "Clean and Press",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケトルベルクリーン",
+      "nameJa": "ケトルベルクリーン",
+      "nameEn": "Kettlebell Clean",
+      "family": "isolation",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケトルベルスイング",
+      "nameJa": "ケトルベルスイング",
+      "nameEn": "Kettlebell Swing",
+      "family": "isolation",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケトルベルスナッチ",
+      "nameJa": "ケトルベルスナッチ",
+      "nameEn": "Kettlebell Snatch",
+      "family": "isolation",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルアップライトロウ",
+      "nameJa": "ケーブルアップライトロウ",
+      "nameEn": "Cable Upright Row",
+      "family": "row",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルウッドチョップ",
+      "nameJa": "ケーブルウッドチョップ",
+      "nameEn": "Cable Woodchop",
+      "family": "abMachine",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルカール",
+      "nameJa": "ケーブルカール",
+      "nameEn": "Cable Curl",
+      "family": "curl",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルキックバック",
+      "nameJa": "ケーブルキックバック",
+      "nameEn": "Cable Kickback",
+      "family": "triceps",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルクランチ",
+      "nameJa": "ケーブルクランチ",
+      "nameEn": "Cable Crunch",
+      "family": "abMachine",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルクロスオーバー",
+      "nameJa": "ケーブルクロスオーバー",
+      "nameEn": "Cable Crossover",
+      "family": "isolation",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルサイドベンド",
+      "nameJa": "ケーブルサイドベンド",
+      "nameEn": "Cable Side Bend",
+      "family": "abMachine",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルサイドレイズ",
+      "nameJa": "ケーブルサイドレイズ",
+      "nameEn": "Cable Side Raise",
+      "family": "raise",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルシュラッグ",
+      "nameJa": "ケーブルシュラッグ",
+      "nameEn": "Cable Shrug",
+      "family": "shrug",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルチェストプレス",
+      "nameJa": "ケーブルチェストプレス",
+      "nameEn": "Cable Chest Press",
+      "family": "bench",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルハンマーカール",
+      "nameJa": "ケーブルハンマーカール",
+      "nameEn": "Cable Hammer Curl",
+      "family": "curl",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルヒップアブダクション",
+      "nameJa": "ケーブルヒップアブダクション",
+      "nameEn": "Cable Hip Abduction",
+      "family": "adductionAbduction",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルフライ",
+      "nameJa": "ケーブルフライ",
+      "nameEn": "Cable Fly",
+      "family": "fly",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルフロントレイズ",
+      "nameJa": "ケーブルフロントレイズ",
+      "nameEn": "Cable Front Raise",
+      "family": "raise",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルプルオーバー",
+      "nameJa": "ケーブルプルオーバー",
+      "nameEn": "Cable Pullover",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルプルスルー",
+      "nameJa": "ケーブルプルスルー",
+      "nameEn": "Cable Pull-Through",
+      "family": "isolation",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルプレスダウン",
+      "nameJa": "ケーブルプレスダウン",
+      "nameEn": "Cable Pressdown",
+      "family": "triceps",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ケーブルリアレイズ",
+      "nameJa": "ケーブルリアレイズ",
+      "nameEn": "Cable Rear Delt Raise",
+      "family": "raise",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "コンセントレーションカール",
+      "nameJa": "コンセントレーションカール",
+      "nameEn": "Concentration Curl",
+      "family": "curl",
+      "coefficient": 0.75,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "コンバージングチェストプレス",
+      "nameJa": "コンバージングチェストプレス",
+      "nameEn": "Converging Chest Press",
+      "family": "bench",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ゴブレットスクワット",
+      "nameJa": "ゴブレットスクワット",
+      "nameEn": "Goblet Squat",
+      "family": "squat",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "サイドベンド",
+      "nameJa": "サイドベンド",
+      "nameEn": "Side Bend",
+      "family": "abMachine",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "サイドレイズ",
+      "nameJa": "サイドレイズ",
+      "nameEn": "Side Raise",
+      "family": "raise",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "シュラッグ",
+      "nameJa": "シュラッグ",
+      "nameEn": "Shrug",
+      "family": "shrug",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "シーテッドレッグカール",
+      "nameJa": "シーテッドレッグカール",
+      "nameEn": "Seated Leg Curl",
+      "family": "legCurl",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "シーテッドロー",
+      "nameJa": "シーテッドロー",
+      "nameEn": "Seated Row",
+      "family": "row",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "シールロウ",
+      "nameJa": "シールロウ",
+      "nameEn": "Seal Row",
+      "family": "row",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ジャーク",
+      "nameJa": "ジャーク",
+      "nameEn": "Jerk",
+      "family": "isolation",
+      "coefficient": 1.25,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スカルクラッシャー",
+      "nameJa": "スカルクラッシャー",
+      "nameEn": "Skull Crusher",
+      "family": "triceps",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スキャプラプレーン",
+      "nameJa": "スキャプラプレーン",
+      "nameEn": "Scaption Raise",
+      "family": "raise",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スタンディングレッグカール",
+      "nameJa": "スタンディングレッグカール",
+      "nameEn": "Standing Leg Curl",
+      "family": "legCurl",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スティッフレッグデッドリフト",
+      "nameJa": "スティッフレッグデッドリフト",
+      "nameEn": "Stiff-Leg Deadlift",
+      "family": "deadlift",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ステップアップ",
+      "nameJa": "ステップアップ",
+      "nameEn": "Step-up",
+      "family": "squat",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スナッチ",
+      "nameJa": "スナッチ",
+      "nameEn": "Snatch",
+      "family": "isolation",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スパイダーカール",
+      "nameJa": "スパイダーカール",
+      "nameEn": "Spider Curl",
+      "family": "curl",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スプリットジャーク",
+      "nameJa": "スプリットジャーク",
+      "nameEn": "Split Jerk",
+      "family": "squat",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スベンドプレス",
+      "nameJa": "スベンドプレス",
+      "nameEn": "Svend Press",
+      "family": "isolation",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スモウデッドリフト",
+      "nameJa": "スモウデッドリフト",
+      "nameEn": "Sumo Deadlift",
+      "family": "deadlift",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スラスター",
+      "nameJa": "スラスター",
+      "nameEn": "Thruster",
+      "family": "isolation",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "スレッドプッシュ",
+      "nameJa": "スレッドプッシュ",
+      "nameEn": "Sled Push",
+      "family": "isolation",
+      "coefficient": 1.4,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ゼルチャースクワット",
+      "nameJa": "ゼルチャースクワット",
+      "nameEn": "Zercher Squat",
+      "family": "squat",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ゾットマンカール",
+      "nameJa": "ゾットマンカール",
+      "nameEn": "Zottman Curl",
+      "family": "curl",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "タオルカール",
+      "nameJa": "タオルカール",
+      "nameEn": "Towel Curl",
+      "family": "curl",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ターキッシュゲットアップ",
+      "nameJa": "ターキッシュゲットアップ",
+      "nameEn": "Turkish Get-up",
+      "family": "isolation",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ダンベルカール",
+      "nameJa": "ダンベルカール",
+      "nameEn": "Dumbbell Curl",
+      "family": "curl",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ダンベルショルダープレス",
+      "nameJa": "ダンベルショルダープレス",
+      "nameEn": "Dumbbell Shoulder Press",
+      "family": "overhead",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ダンベルスクイーズプレス",
+      "nameJa": "ダンベルスクイーズプレス",
+      "nameEn": "Dumbbell Squeeze Press",
+      "family": "isolation",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ダンベルフライ",
+      "nameJa": "ダンベルフライ",
+      "nameEn": "Dumbbell Fly",
+      "family": "fly",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ダンベルプルオーバー",
+      "nameJa": "ダンベルプルオーバー",
+      "nameEn": "Dumbbell Pullover",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ダンベルベンチプレス",
+      "nameJa": "ダンベルベンチプレス",
+      "nameEn": "Dumbbell Bench Press",
+      "family": "bench",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チェストサポートダンベルロウ",
+      "nameJa": "チェストサポートダンベルロウ",
+      "nameEn": "Chest-Supported Dumbbell Row",
+      "family": "row",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チェストプレス",
+      "nameJa": "チェストプレス",
+      "nameEn": "Chest Press",
+      "family": "bench",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チューブカール",
+      "nameJa": "チューブカール",
+      "nameEn": "Band Curl",
+      "family": "curl",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チューブサイドレイズ",
+      "nameJa": "チューブサイドレイズ",
+      "nameEn": "Band Lateral Raise",
+      "family": "raise",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チューブショルダープレス",
+      "nameJa": "チューブショルダープレス",
+      "nameEn": "Band Shoulder Press",
+      "family": "overhead",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チューブプレスダウン",
+      "nameJa": "チューブプレスダウン",
+      "nameEn": "Band Pressdown",
+      "family": "triceps",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チューブラットプルダウン",
+      "nameJa": "チューブラットプルダウン",
+      "nameEn": "Band Lat Pulldown",
+      "family": "latPulldown",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "チューブロウ",
+      "nameJa": "チューブロウ",
+      "nameEn": "Band Row",
+      "family": "row",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "テイトプレス",
+      "nameJa": "テイトプレス",
+      "nameEn": "Tate Press",
+      "family": "triceps",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ディップス",
+      "nameJa": "ディップス",
+      "nameEn": "Dips",
+      "family": "pull",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": true
+    },
+    {
+      "id": "デクラインダンベルフライ",
+      "nameJa": "デクラインダンベルフライ",
+      "nameEn": "Decline Dumbbell Fly",
+      "family": "fly",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "デクラインダンベルベンチプレス",
+      "nameJa": "デクラインダンベルベンチプレス",
+      "nameEn": "Decline Dumbbell Bench Press",
+      "family": "bench",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "デクラインチェストプレス",
+      "nameJa": "デクラインチェストプレス",
+      "nameEn": "Decline Chest Press",
+      "family": "bench",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "デクラインベンチプレス",
+      "nameJa": "デクラインベンチプレス",
+      "nameEn": "Decline Bench Press",
+      "family": "bench",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "デフィシットデッドリフト",
+      "nameJa": "デフィシットデッドリフト",
+      "nameEn": "Deficit Deadlift",
+      "family": "deadlift",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "トラップバーシュラッグ",
+      "nameJa": "トラップバーシュラッグ",
+      "nameEn": "Trap Bar Shrug",
+      "family": "shrug",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "トラップバーデッドリフト",
+      "nameJa": "トラップバーデッドリフト",
+      "nameEn": "Trap-Bar Deadlift",
+      "family": "deadlift",
+      "coefficient": 1.15,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ドラッグカール",
+      "nameJa": "ドラッグカール",
+      "nameEn": "Drag Curl",
+      "family": "curl",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ナローベンチプレス",
+      "nameJa": "ナローベンチプレス",
+      "nameEn": "Close Grip Bench Press",
+      "family": "bench",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ハックスクワット",
+      "nameJa": "ハックスクワット",
+      "nameEn": "Hack Squat",
+      "family": "squat",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ハングクリーン",
+      "nameJa": "ハングクリーン",
+      "nameEn": "Hang Clean",
+      "family": "isolation",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ハングスナッチ",
+      "nameJa": "ハングスナッチ",
+      "nameEn": "Hang Snatch",
+      "family": "isolation",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ハンマーカール",
+      "nameJa": "ハンマーカール",
+      "nameEn": "Hammer Curl",
+      "family": "curl",
+      "coefficient": 1.15,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ハーフデッドリフト",
+      "nameJa": "ハーフデッドリフト",
+      "nameEn": "Half Deadlift",
+      "family": "deadlift",
+      "coefficient": 1.3,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "バンドプルアパート",
+      "nameJa": "バンドプルアパート",
+      "nameEn": "Band Pull-Apart",
+      "family": "isolation",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "バーベルカール",
+      "nameJa": "バーベルカール",
+      "nameEn": "Barbell Curl",
+      "family": "curl",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "パロフプレス",
+      "nameJa": "パロフプレス",
+      "nameEn": "Pallof Press",
+      "family": "isolation",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "パワークリーン",
+      "nameJa": "パワークリーン",
+      "nameEn": "Power Clean",
+      "family": "isolation",
+      "coefficient": 1.3,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "パワースナッチ",
+      "nameJa": "パワースナッチ",
+      "nameEn": "Power Snatch",
+      "family": "isolation",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ビハインドネックプレス",
+      "nameJa": "ビハインドネックプレス",
+      "nameEn": "Behind-the-Neck Press",
+      "family": "isolation",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ファーマーズウォーク",
+      "nameJa": "ファーマーズウォーク",
+      "nameEn": "Farmer's Walk",
+      "family": "isolation",
+      "coefficient": 1.4,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "フェイスプル",
+      "nameJa": "フェイスプル",
+      "nameEn": "Face Pull",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "フレンチプレス",
+      "nameJa": "フレンチプレス",
+      "nameEn": "French Press",
+      "family": "triceps",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "フロアプレス",
+      "nameJa": "フロアプレス",
+      "nameEn": "Floor Press",
+      "family": "bench",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "フロントスクワット",
+      "nameJa": "フロントスクワット",
+      "nameEn": "Front Squat",
+      "family": "squat",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "フロントレイズ",
+      "nameJa": "フロントレイズ",
+      "nameEn": "Front Raise",
+      "family": "raise",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "プッシュジャーク",
+      "nameJa": "プッシュジャーク",
+      "nameEn": "Push Jerk",
+      "family": "isolation",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "プッシュプレス",
+      "nameJa": "プッシュプレス",
+      "nameEn": "Push Press",
+      "family": "overhead",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "プリチャーカール",
+      "nameJa": "プリチャーカール",
+      "nameEn": "Preacher Curl",
+      "family": "curl",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "プレートフロントレイズ",
+      "nameJa": "プレートフロントレイズ",
+      "nameEn": "Plate Front Raise",
+      "family": "raise",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ベイジアンカール",
+      "nameJa": "ベイジアンカール",
+      "nameEn": "Bayesian Curl",
+      "family": "curl",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ベルトスクワット",
+      "nameJa": "ベルトスクワット",
+      "nameEn": "Belt Squat",
+      "family": "squat",
+      "coefficient": 1.15,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ペックフライ",
+      "nameJa": "ペックフライ",
+      "nameEn": "Pec Fly",
+      "family": "fly",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ペンデュラムスクワット",
+      "nameJa": "ペンデュラムスクワット",
+      "nameEn": "Pendulum Squat",
+      "family": "squat",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ペンドレイロウ",
+      "nameJa": "ペンドレイロウ",
+      "nameEn": "Pendlay Row",
+      "family": "row",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ボックススクワット",
+      "nameJa": "ボックススクワット",
+      "nameEn": "Box Squat",
+      "family": "squat",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ポーズスクワット",
+      "nameJa": "ポーズスクワット",
+      "nameEn": "Pause Squat",
+      "family": "squat",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンTバーロウ",
+      "nameJa": "マシンTバーロウ",
+      "nameEn": "Machine T-bar Row",
+      "family": "row",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンアップライトロウ",
+      "nameJa": "マシンアップライトロウ",
+      "nameEn": "Machine Upright Row",
+      "family": "row",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンインクラインカール",
+      "nameJa": "マシンインクラインカール",
+      "nameEn": "Machine Incline Curl",
+      "family": "curl",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンインクラインフライ",
+      "nameJa": "マシンインクラインフライ",
+      "nameEn": "Machine Incline Fly",
+      "family": "fly",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンオーバーヘッドエクステンション",
+      "nameJa": "マシンオーバーヘッドエクステンション",
+      "nameEn": "Machine Overhead Extension",
+      "family": "triceps",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンカール",
+      "nameJa": "マシンカール",
+      "nameEn": "Machine Curl",
+      "family": "curl",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンキックバック",
+      "nameJa": "マシンキックバック",
+      "nameEn": "Machine Kickback",
+      "family": "triceps",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンクランチ",
+      "nameJa": "マシンクランチ",
+      "nameEn": "Machine Crunch",
+      "family": "abMachine",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシングッドモーニング",
+      "nameJa": "マシングッドモーニング",
+      "nameEn": "Machine Good Morning",
+      "family": "deadlift",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシングルートブリッジ",
+      "nameJa": "マシングルートブリッジ",
+      "nameEn": "Machine Glute Bridge",
+      "family": "hip",
+      "coefficient": 1.15,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンサイドベンド",
+      "nameJa": "マシンサイドベンド",
+      "nameEn": "Machine Side Bend",
+      "family": "abMachine",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンサイドレイズ",
+      "nameJa": "マシンサイドレイズ",
+      "nameEn": "Machine Side Raise",
+      "family": "raise",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンシュラッグ",
+      "nameJa": "マシンシュラッグ",
+      "nameEn": "Machine Shrug",
+      "family": "shrug",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンショルダープレス",
+      "nameJa": "マシンショルダープレス",
+      "nameEn": "Machine Shoulder Press",
+      "family": "overhead",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンスカルクラッシャー",
+      "nameJa": "マシンスカルクラッシャー",
+      "nameEn": "Machine Skull Crusher",
+      "family": "triceps",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンスキャプラプレーン",
+      "nameJa": "マシンスキャプラプレーン",
+      "nameEn": "Machine Scaption Raise",
+      "family": "raise",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンステップアップ",
+      "nameJa": "マシンステップアップ",
+      "nameEn": "Machine Step-up",
+      "family": "singleLegSquat",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンスプリットスクワット",
+      "nameJa": "マシンスプリットスクワット",
+      "nameEn": "Machine Split Squat",
+      "family": "singleLegSquat",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンディップス",
+      "nameJa": "マシンディップス",
+      "nameEn": "Machine Dip",
+      "family": "bench",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンデッドリフト",
+      "nameJa": "マシンデッドリフト",
+      "nameEn": "Machine Deadlift",
+      "family": "deadlift",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンバックエクステンション",
+      "nameJa": "マシンバックエクステンション",
+      "nameEn": "Machine Back Extension",
+      "family": "isolation",
+      "coefficient": 1.2,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンヒップスラスト",
+      "nameJa": "マシンヒップスラスト",
+      "nameEn": "Machine Hip Thrust",
+      "family": "hip",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンフェイスプル",
+      "nameJa": "マシンフェイスプル",
+      "nameEn": "Machine Face Pull",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンフロントレイズ",
+      "nameJa": "マシンフロントレイズ",
+      "nameEn": "Machine Front Raise",
+      "family": "raise",
+      "coefficient": 1.05,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンブルガリアンスクワット",
+      "nameJa": "マシンブルガリアンスクワット",
+      "nameEn": "Machine Bulgarian Split Squat",
+      "family": "singleLegSquat",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンプリチャーカール",
+      "nameJa": "マシンプリチャーカール",
+      "nameEn": "Machine Preacher Curl",
+      "family": "curl",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンプルオーバー",
+      "nameJa": "マシンプルオーバー",
+      "nameEn": "Machine Pullover",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンプレスダウン",
+      "nameJa": "マシンプレスダウン",
+      "nameEn": "Machine Pressdown",
+      "family": "triceps",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンランジ",
+      "nameJa": "マシンランジ",
+      "nameEn": "Machine Lunge",
+      "family": "singleLegSquat",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンリアデルト",
+      "nameJa": "マシンリアデルト",
+      "nameEn": "Machine Rear Delt",
+      "family": "raise",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンリストカール",
+      "nameJa": "マシンリストカール",
+      "nameEn": "Machine Wrist Curl",
+      "family": "isolation",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンリバースリストカール",
+      "nameJa": "マシンリバースリストカール",
+      "nameEn": "Machine Reverse Wrist Curl",
+      "family": "isolation",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンルーマニアンデッドリフト",
+      "nameJa": "マシンルーマニアンデッドリフト",
+      "nameEn": "Machine Romanian Deadlift",
+      "family": "deadlift",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マシンレッグレイズ",
+      "nameJa": "マシンレッグレイズ",
+      "nameEn": "Machine Leg Raise",
+      "family": "abMachine",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "マッスルアップ",
+      "nameJa": "マッスルアップ",
+      "nameEn": "Muscle-up",
+      "family": "pull",
+      "coefficient": 0.85,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": true
+    },
+    {
+      "id": "ミリタリープレス",
+      "nameJa": "ミリタリープレス",
+      "nameEn": "Military Press",
+      "family": "overhead",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "メディシンボールスラム",
+      "nameJa": "メディシンボールスラム",
+      "nameEn": "Medicine Ball Slam",
+      "family": "isolation",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "メドウズロウ",
+      "nameJa": "メドウズロウ",
+      "nameEn": "Meadows Row",
+      "family": "row",
+      "coefficient": 0.65,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ライイングケーブルプルオーバー",
+      "nameJa": "ライイングケーブルプルオーバー",
+      "nameEn": "Lying Cable Pullover",
+      "family": "isolation",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ライイングレッグカール",
+      "nameJa": "ライイングレッグカール",
+      "nameEn": "Lying Leg Curl",
+      "family": "legCurl",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ラットプルダウン",
+      "nameJa": "ラットプルダウン",
+      "nameEn": "Lat Pulldown",
+      "family": "latPulldown",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ランドマインスクワット",
+      "nameJa": "ランドマインスクワット",
+      "nameEn": "Landmine Squat",
+      "family": "squat",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ランドマインプレス",
+      "nameJa": "ランドマインプレス",
+      "nameEn": "Landmine Press",
+      "family": "overhead",
+      "coefficient": 0.65,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リアデルト",
+      "nameJa": "リアデルト",
+      "nameEn": "Rear Delt",
+      "family": "raise",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": true,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リストカール",
+      "nameJa": "リストカール",
+      "nameEn": "Wrist Curl",
+      "family": "isolation",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リストローラー",
+      "nameJa": "リストローラー",
+      "nameEn": "Wrist Roller",
+      "family": "row",
+      "coefficient": 0.7,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リバースカール",
+      "nameJa": "リバースカール",
+      "nameEn": "Reverse Curl",
+      "family": "curl",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リバースハイパーエクステンション",
+      "nameJa": "リバースハイパーエクステンション",
+      "nameEn": "Reverse Hyperextension",
+      "family": "isolation",
+      "coefficient": 1.1,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リバースリストカール",
+      "nameJa": "リバースリストカール",
+      "nameEn": "Reverse Wrist Curl",
+      "family": "isolation",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "リングディップス",
+      "nameJa": "リングディップス",
+      "nameEn": "Ring Dip",
+      "family": "pull",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": true
+    },
+    {
+      "id": "レッグエクステンション",
+      "nameJa": "レッグエクステンション",
+      "nameEn": "Leg Extension",
+      "family": "legExtension",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "レッグプレス",
+      "nameJa": "レッグプレス",
+      "nameEn": "Leg Press",
+      "family": "legPress",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ローtoハイケーブルフライ",
+      "nameJa": "ローtoハイケーブルフライ",
+      "nameEn": "Low-to-High Cable Fly",
+      "family": "fly",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ロータリートルソー",
+      "nameJa": "ロータリートルソー",
+      "nameEn": "Rotary Torso",
+      "family": "abMachine",
+      "coefficient": 0.8,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ワイドグリップベンチプレス",
+      "nameJa": "ワイドグリップベンチプレス",
+      "nameEn": "Wide Grip Bench Press",
+      "family": "bench",
+      "coefficient": 0.95,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "ワンハンドロー",
+      "nameJa": "ワンハンドロー",
+      "nameEn": "One-arm Row",
+      "family": "row",
+      "coefficient": 0.6,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    },
+    {
+      "id": "懸垂",
+      "nameJa": "懸垂",
+      "nameEn": "Pull-up",
+      "family": "pull",
+      "coefficient": 1.0,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": true
+    },
+    {
+      "id": "逆手プレスダウン",
+      "nameJa": "逆手プレスダウン",
+      "nameEn": "Reverse-Grip Pressdown",
+      "family": "triceps",
+      "coefficient": 0.9,
+      "featured": false,
+      "doublesDumbbell": false,
+      "usesTotalBodyLoad": false
+    }
+  ]
+}
