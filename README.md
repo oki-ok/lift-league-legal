@@ -8,6 +8,7 @@ App Store Connect と Google Play には **HTTPS の公開URL** が必要です�
 - 利用規約: `https://oki-ok.github.io/lift-league-legal/terms.html`
 - アカウント削除の依頼: `https://oki-ok.github.io/lift-league-legal/delete-account.html`
 - Webランク判定: `https://oki-ok.github.io/lift-league-legal/rank/`
+- BIG3記録会の公開順位: `https://oki-ok.github.io/lift-league-legal/meet/#公開トークン`
 
 Google Play のデータセーフティでは、アカウント削除用URLに削除依頼ページを登録します。
 
