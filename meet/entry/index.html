@@ -73,8 +73,15 @@
     const codeEl = document.getElementById('entry-code');
     const openApp = document.getElementById('open-app');
     codeEl.textContent = token || 'リンクの末尾に申込コードがありません';
+    function appUrl() {
+      return 'liftleague://entry?token=' + encodeURIComponent(token) + '&n=' + Date.now();
+    }
     if (token) {
-      openApp.href = 'liftleague://entry?token=' + encodeURIComponent(token);
+      openApp.href = appUrl();
+      openApp.addEventListener('click', (event) => {
+        event.preventDefault();
+        window.location.href = appUrl();
+      });
     } else {
       openApp.removeAttribute('href');
     }
