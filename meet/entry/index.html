@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <title>BIG3記録会 事前申込</title>
+  <link rel="stylesheet" href="../meet.css" />
+</head>
+<body>
+  <main class="page">
+    <p class="eyebrow">LIFT LEAGUE</p>
+    <h1>BIG3記録会 事前申込</h1>
+    <p class="lead">
+      申し込みは LiftLeague アプリから行います。ログインした自分のアカウントで、プロフィールの「大会に申し込む」を開き、このページのコード、リンク、またはQRを使ってください。
+    </p>
+    <p class="note">未ログインでは申し込めません。ニックネームは使えません。ふりがなは必須です。</p>
+    <p class="note">申込コード</p>
+    <p id="entry-code" class="lead"></p>
+    <p class="note">
+      体重は公開が基本です。非公開にしたい場合だけ申込画面で選びます。GLポイントと体重比は順位表示のため公開されます。
+    </p>
+    <p class="note">
+      <a href="../../privacy.html" rel="noreferrer">プライバシーポリシー</a>
+    </p>
+  </main>
+  <script>
+    const token = (location.hash || '').replace(/^#/, '').trim();
+    document.getElementById('entry-code').textContent = token || 'リンクの末尾に申込コードがありません';
+  </script>
+</body>
+</html>
