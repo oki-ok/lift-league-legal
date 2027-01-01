@@ -61,8 +61,8 @@
     <form id="guide-form">
       <label for="gmail">Gmail（必須）</label>
       <input id="gmail" name="gmail" type="email" autocomplete="email" required />
-      <label for="display-name">氏名（任意）</label>
-      <input id="display-name" name="display-name" type="text" maxlength="80" autocomplete="name" />
+      <label for="display-name">氏名（必須）</label>
+      <input id="display-name" name="display-name" type="text" maxlength="80" autocomplete="name" required />
       <p class="note">利用目的: クローズドテスト案内と大会申込案内の送信のため</p>
       <label class="consent">
         <input id="agreed" type="checkbox" />
@@ -112,11 +112,15 @@
         return;
       }
       if (!gmailOk(gmail)) {
-        showError('Gmail の形式を確認してください。');
+        showError('Gmail の形式を確認してください。 / Check the Gmail address.');
+        return;
+      }
+      if (!displayName) {
+        showError('氏名を入力してください。 / Enter your name.');
         return;
       }
       if (!agreed) {
-        showError('利用目的への同意が必要です。');
+        showError('利用目的への同意が必要です。 / You need to agree to the purpose of use.');
         return;
       }
       const cfg = window.LIFT_LEAGUE_RANK || {};
@@ -142,7 +146,20 @@
           }),
         });
         if (!res.ok) {
-          showError('送信できませんでした。入力内容を確認して、しばらくしてからやり直してください。');
+          let detail = '';
+          try {
+            const body = await res.json();
+            detail = String(body.message || body.error || body.hint || '');
+          } catch (_) {}
+          if (detail.includes('name_required')) {
+            showError('氏名を入力してください。 / Enter your name.');
+          } else if (detail.includes('invalid_name')) {
+            showError('氏名は80文字以内で入力してください。 / Enter a name of 80 characters or fewer.');
+          } else if (detail.includes('invalid_gmail')) {
+            showError('Gmail の形式を確認してください。 / Check the Gmail address.');
+          } else {
+            showError('送信できませんでした。入力内容を確認して、しばらくしてからやり直してください。 / Could not send. Check the form and try again later.');
+          }
           submitBtn.disabled = false;
           return;
         }
