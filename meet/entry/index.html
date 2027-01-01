@@ -59,7 +59,7 @@
     </ol>
     <a id="open-app" class="cta" href="#">アプリで申し込む</a>
     <a class="store" href="https://apps.apple.com/app/id6811578725">App Store</a>
-    <a class="store" href="./android.html">Google Play（クローズドテスト）</a>
+    <a id="android-guide" class="store" href="./android.html">Google Play（クローズドテスト）</a>
     <p class="note">申込コード</p>
     <div class="code-row">
       <p id="entry-code" class="lead"></p>
@@ -76,6 +76,7 @@
     codeEl.textContent = token || 'リンクの末尾に申込コードがありません';
     if (token) {
       openApp.href = 'liftleague://entry?token=' + encodeURIComponent(token);
+      document.getElementById('android-guide').href = './android.html#' + encodeURIComponent(token);
     } else {
       openApp.removeAttribute('href');
     }

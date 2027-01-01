@@ -4,23 +4,155 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="liftleague-android-guide" content="1" />
   <title>LiftLeague Android クローズドテスト</title>
   <link rel="stylesheet" href="../meet.css" />
+  <style>
+    label { display: block; margin: 14px 0 6px; font-weight: 700; }
+    input[type="email"], input[type="text"] {
+      width: 100%;
+      border: 1px solid var(--line);
+      background: #1b1b24;
+      color: var(--iron);
+      border-radius: 10px;
+      padding: 12px;
+      font: inherit;
+    }
+    .consent {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      margin: 16px 0;
+    }
+    .consent input { margin-top: 4px; }
+    .cta {
+      display: block;
+      width: 100%;
+      margin: 16px 0 12px;
+      padding: 16px 18px;
+      border: 0;
+      border-radius: 14px;
+      background: #c9893a;
+      color: #14110c;
+      font-size: 18px;
+      font-weight: 800;
+      text-align: center;
+    }
+    .hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+    .join {
+      display: block;
+      margin: 12px 0;
+      word-break: break-all;
+    }
+  </style>
 </head>
 <body>
   <main class="page">
     <p class="eyebrow">LIFT LEAGUE</p>
     <h1>Android はクローズドテスト中です</h1>
     <p class="lead">
-      Google Play の製品版はまだ公開していません。参加用の案内を受け取っている人だけが、テスト版を入れられます。
+      Google Play の製品版はまだ公開していません。Gmail を送ると、運営がテスターへ追加し、参加リンクと大会申込リンクをメールで案内します。
     </p>
     <p class="note">
-      製品版の公開後は、このページを Google Play のストアページへ差し替えます。
+      すでにテスター参加済みの人は、次の参加リンクから入れます。
+      <a class="join" href="https://play.google.com/apps/testing/com.liftleague.lift_league">https://play.google.com/apps/testing/com.liftleague.lift_league</a>
+    </p>
+    <form id="guide-form">
+      <label for="gmail">Gmail（必須）</label>
+      <input id="gmail" name="gmail" type="email" autocomplete="email" required />
+      <label for="display-name">氏名（任意）</label>
+      <input id="display-name" name="display-name" type="text" maxlength="80" autocomplete="name" />
+      <p class="note">利用目的: クローズドテスト案内と大会申込案内の送信のため</p>
+      <label class="consent">
+        <input id="agreed" type="checkbox" />
+        <span>上記の利用目的で Gmail と氏名を預かることに同意します（必須）</span>
+      </label>
+      <div class="hp" aria-hidden="true">
+        <label for="website">Website</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+      <button id="submit" class="cta" type="submit">案内を申請する</button>
+      <p id="error" class="error hidden"></p>
+      <p id="done" class="lead hidden">案内を準備します。メールを確認してください</p>
+    </form>
+    <p class="note">
+      <a href="../../privacy.html" rel="noreferrer">プライバシーポリシー</a>
+    </p>
+    <p class="note">
+      <a id="back-entry" href="./">申込ページへ戻る</a>
     </p>
     <!-- PLAY_STORE_URL: 製品版公開後に https://play.google.com/store/apps/details?id=com.liftleague.lift_league へ差し替える -->
-    <p class="note">
-      <a href="./">申込ページへ戻る</a>
-    </p>
   </main>
+  <script src="../../rank/config.js"></script>
+  <script>
+    const token = (location.hash || '').replace(/^#/, '').trim();
+    const back = document.getElementById('back-entry');
+    if (token) back.href = './#' + encodeURIComponent(token);
+    const form = document.getElementById('guide-form');
+    const errorEl = document.getElementById('error');
+    const doneEl = document.getElementById('done');
+    const submitBtn = document.getElementById('submit');
+    function showError(text) {
+      errorEl.textContent = text;
+      errorEl.classList.remove('hidden');
+    }
+    function gmailOk(value) {
+      return /^[a-z0-9._%+\-]+@(gmail|googlemail)\.com$/i.test(value.trim());
+    }
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      errorEl.classList.add('hidden');
+      const gmail = document.getElementById('gmail').value.trim();
+      const displayName = document.getElementById('display-name').value.trim();
+      const agreed = document.getElementById('agreed').checked;
+      const website = document.getElementById('website').value;
+      if (!token) {
+        showError('申込ページから開き直してください。');
+        return;
+      }
+      if (!gmailOk(gmail)) {
+        showError('Gmail の形式を確認してください。');
+        return;
+      }
+      if (!agreed) {
+        showError('利用目的への同意が必要です。');
+        return;
+      }
+      const cfg = window.LIFT_LEAGUE_RANK || {};
+      if (!cfg.supabaseUrl || !cfg.anonKey) {
+        showError('送信できませんでした。しばらくしてからやり直してください。');
+        return;
+      }
+      submitBtn.disabled = true;
+      try {
+        const res = await fetch(cfg.supabaseUrl + '/rest/v1/rpc/big3_submit_android_guide_request', {
+          method: 'POST',
+          headers: {
+            apikey: cfg.anonKey,
+            Authorization: 'Bearer ' + cfg.anonKey,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            p_token: token,
+            p_gmail: gmail,
+            p_display_name: displayName,
+            p_agreed: true,
+            p_website: website,
+          }),
+        });
+        if (!res.ok) {
+          showError('送信できませんでした。入力内容を確認して、しばらくしてからやり直してください。');
+          submitBtn.disabled = false;
+          return;
+        }
+        form.classList.add('hidden');
+        doneEl.classList.remove('hidden');
+      } catch (_) {
+        showError('送信できませんでした。しばらくしてからやり直してください。');
+        submitBtn.disabled = false;
+      }
+    });
+  </script>
 </body>
 </html>
