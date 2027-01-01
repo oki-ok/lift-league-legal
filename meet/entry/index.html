@@ -76,10 +76,16 @@
     function appUrl() {
       return 'liftleague://entry?token=' + encodeURIComponent(token) + '&n=' + Date.now();
     }
+    function refreshAppHref() {
+      if (token) openApp.href = appUrl();
+    }
     if (token) {
-      openApp.href = appUrl();
-      openApp.addEventListener('click', () => {
-        openApp.href = appUrl();
+      refreshAppHref();
+      openApp.addEventListener('pointerdown', refreshAppHref);
+      openApp.addEventListener('click', refreshAppHref);
+      window.addEventListener('pageshow', refreshAppHref);
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden) refreshAppHref();
       });
     } else {
       openApp.removeAttribute('href');
