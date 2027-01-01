@@ -51,3 +51,4 @@ button {
 .sub { color: var(--ash); font-size: 13px; }
 .champ { color: var(--gold); font-size: 12px; }
 a { color: var(--iron); }
+.cta, .store { box-sizing: border-box; }

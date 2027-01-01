@@ -7,27 +7,86 @@
   <meta name="referrer" content="no-referrer" />
   <title>BIG3記録会 事前申込</title>
   <link rel="stylesheet" href="../meet.css" />
+  <style>
+    .cta {
+      display: block;
+      width: 100%;
+      margin: 20px 0 12px;
+      padding: 16px 18px;
+      border: 0;
+      border-radius: 14px;
+      background: #c9893a;
+      color: #14110c;
+      font-size: 20px;
+      font-weight: 800;
+      text-align: center;
+      text-decoration: none;
+    }
+    .store {
+      display: block;
+      width: 100%;
+      margin: 8px 0;
+      padding: 12px 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      text-align: center;
+      text-decoration: none;
+    }
+    .code-row {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+    }
+    #entry-code {
+      flex: 1;
+      margin: 0;
+      word-break: break-all;
+      overflow-wrap: anywhere;
+    }
+    ol.steps { padding-left: 1.2rem; color: var(--ash); }
+    ol.steps li { margin: 6px 0; }
+  </style>
 </head>
 <body>
   <main class="page">
     <p class="eyebrow">LIFT LEAGUE</p>
     <h1>BIG3記録会 事前申込</h1>
-    <p class="lead">
-      申し込みは LiftLeague アプリから行います。ログインした自分のアカウントで、プロフィールの「大会に申し込む」を開き、このページのコード、リンク、またはQRを使ってください。
-    </p>
-    <p class="note">未ログインでは申し込めません。ニックネームは使えません。ふりがなは必須です。</p>
+    <ol class="steps">
+      <li>アプリを入れる</li>
+      <li>登録・ログインする</li>
+      <li>このページのボタンから申し込む</li>
+    </ol>
+    <a id="open-app" class="cta" href="#">アプリで申し込む</a>
+    <a class="store" href="https://apps.apple.com/app/id6811578725">App Store</a>
+    <a class="store" href="./android.html">Google Play（クローズドテスト）</a>
     <p class="note">申込コード</p>
-    <p id="entry-code" class="lead"></p>
-    <p class="note">
-      体重は公開が基本です。非公開にしたい場合だけ申込画面で選びます。GLポイントと体重比は順位表示のため公開されます。
-    </p>
+    <div class="code-row">
+      <p id="entry-code" class="lead"></p>
+      <button id="copy-code" type="button">コピー</button>
+    </div>
     <p class="note">
       <a href="../../privacy.html" rel="noreferrer">プライバシーポリシー</a>
     </p>
   </main>
   <script>
     const token = (location.hash || '').replace(/^#/, '').trim();
-    document.getElementById('entry-code').textContent = token || 'リンクの末尾に申込コードがありません';
+    const codeEl = document.getElementById('entry-code');
+    const openApp = document.getElementById('open-app');
+    codeEl.textContent = token || 'リンクの末尾に申込コードがありません';
+    if (token) {
+      openApp.href = 'liftleague://entry?token=' + encodeURIComponent(token);
+    } else {
+      openApp.removeAttribute('href');
+    }
+    document.getElementById('copy-code').addEventListener('click', async () => {
+      if (!token) return;
+      try {
+        await navigator.clipboard.writeText(token);
+        document.getElementById('copy-code').textContent = 'コピーしました';
+      } catch (_) {
+        document.getElementById('copy-code').textContent = 'コピーできません';
+      }
+    });
   </script>
 </body>
 </html>
