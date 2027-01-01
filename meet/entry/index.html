@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="referrer" content="no-referrer" />
+  <meta name="liftleague-entry-page" content="5" />
   <title>BIG3記録会 事前申込</title>
   <link rel="stylesheet" href="../meet.css" />
   <style>
@@ -73,20 +74,8 @@
     const codeEl = document.getElementById('entry-code');
     const openApp = document.getElementById('open-app');
     codeEl.textContent = token || 'リンクの末尾に申込コードがありません';
-    function appUrl() {
-      return 'liftleague://entry?token=' + encodeURIComponent(token) + '&n=' + Date.now();
-    }
-    function refreshAppHref() {
-      if (token) openApp.href = appUrl();
-    }
     if (token) {
-      refreshAppHref();
-      openApp.addEventListener('pointerdown', refreshAppHref);
-      openApp.addEventListener('click', refreshAppHref);
-      window.addEventListener('pageshow', refreshAppHref);
-      document.addEventListener('visibilitychange', () => {
-        if (!document.hidden) refreshAppHref();
-      });
+      openApp.href = 'liftleague://entry?token=' + encodeURIComponent(token);
     } else {
       openApp.removeAttribute('href');
     }
