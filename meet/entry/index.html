@@ -78,9 +78,8 @@
     }
     if (token) {
       openApp.href = appUrl();
-      openApp.addEventListener('click', (event) => {
-        event.preventDefault();
-        window.location.href = appUrl();
+      openApp.addEventListener('click', () => {
+        openApp.href = appUrl();
       });
     } else {
       openApp.removeAttribute('href');
